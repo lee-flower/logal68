@@ -57,8 +57,8 @@ Table of Contents
            1.1.2. The syntax of the strict language
            1.1.3. The syntax of the metalanguage
            1.1.4. The production rules of the metalanguage
-           1.1.5. The production rules of the strict language.
-           1.1.6. The semantics of the strict language.
+           1.1.5. The production rules of the strict language
+           1.1.6. The semantics of the strict language
            1.1.7. The extended language.
            1.1.8. The representation language
        1.2. The metaproduction rules
@@ -229,7 +229,7 @@ PP.1. History of the Draft Report
    a) Working Group 2.1 on ALGOL of the International Federation for Information
    Processing has discussed the development of "ALGOL X", a successor to ALGOL 60
    [3] sinch 1963. At its meeting in Princeton in May 1965, WG 2.1 invited written
-   description of the language based on the previous discussions. At the meeting 
+   description of the language based on the previous discussions. At the meeting
    near Grenoble in October 1965, three reports describing more or less complete
    languages were amongst the contributions, by Niklaus Wirth [5], by Gerhard
    Seegmüller [4] and by Aad van Wijngaarden [6]. In [4] and [5], the
@@ -247,12 +247,12 @@ PP.1. History of the Draft Report
    experience of explaining the language to a skilled audience.
 
    c) The authors acknowledge with pleasure and thanks the whole-hearted
-   cooperation, support, interest, criticism and violent objections from members 
-   of WG 2.1 and many other people interested in ALGOL {Rev.3.15, 16}. Deserving 
+   cooperation, support, interest, criticism and violent objections from members
+   of WG 2.1 and many other people interested in ALGOL {Rev.3.15, 16}. Deserving
    special mention are Jan Garwick, Jack Merner, Peter Ingerman and Manfred Paul
    for [1] and above all Miss Hetty Schuuring for still smiling after several
    years of most demanding typing of a continuously varying manuscript. An
-   occasional choice of a, not inherently meaningful, identifier in the sequel may 
+   occasional choice of a, not inherently meaningful, identifier in the sequel may
    compensate for not mentioning more names in this section.
 
    d) The dogmatic, perhaps pedantic, approach of the authors, and the many errors
@@ -296,7 +296,7 @@ PP.3. Distribution of the Draft Report
    Assembly of IFIP.
 
    c) It is pointed out that anyone, even an author, is invited to send remarks,
-   one is, however, requested to use, as far as feasible, the method of indicating 
+   one is, however, requested to use, as far as feasible, the method of indicating
    errata given in the Ephemeral Epilogue; this method will be clear after reading
    at least a part of the Draft Report.
 
@@ -435,8 +435,8 @@ PP.4. References
    name-value pair and thus chains of indirect addresses can be built up.
 
    e) The ALGOL 60 concept of a procedure body is generalized in ALGOL 68 to the
-   concept "routine", which also includes the formal parameters, and which is 
-   itself a value and therefore can be manipulated like any other values; the 
+   concept "routine", which also includes the formal parameters, and which is
+   itself a value and therefore can be manipulated like any other values; the
    ALGOL 69 concept "format" has no ALGOL 60 counterpart.
 
    f) In contrast with plain values and multiple and structured values composed of
@@ -458,7 +458,7 @@ PP.4. References
    b) Moreover, in ALGOL 68, a "mode-declaration" permits the construction of new
    modes from already existing one. In particular, the modes of multiple values
    and structured values may be defined this way; in addition, the union of modes
-   may be defined for use [insert:e.g.] in an identity-declaration lowing each 
+   may be defined for use [insert:e.g.] in an identity-declaration lowing each
    value referred to by a given name to be of one of the
    [change:netituent->ember] modes.
 
@@ -538,86 +538,86 @@ PP.4. References
 
 1.1.1. The strict, extended and representation languages
 
-   a) ALGOL 68 is a language in which "program" can be formulated for "computers", 
-   i.e. "automata" or "human beings". It is defined in three stages, the "strict 
+   a) ALGOL 68 is a language in which "program" can be formulated for "computers",
+   i.e. "automata" or "human beings". It is defined in three stages, the "strict
    languge", "extended language" and "representation language".
 
-   b) For the definition partly the "English language", and partly a "formal 
-   language" is used. In both languages, and also in the strict language and the 
-   extened language, typographical marks are used which bear no relation to those 
+   b) For the definition partly the "English language", and partly a "formal
+   language" is used. In both languages, and also in the strict language and the
+   extened language, typographical marks are used which bear no relation to those
    used in the representation language.
 
 1.1.2. The syntax of the strict language
 
-   a) The strict language is defined by means of a syntax and semantics. This 
-   syntax is a set of "production rules" for "notions", i.e. nonempty sequences of 
-   "small letters" ("abcdefghijklmnopqrstuvwxyz"), possibly interspersed with 
+   a) The strict language is defined by means of a syntax and semantics. This
+   syntax is a set of "production rules" for "notions", i.e. nonempty sequences of
+   "small letters" ("abcdefghijklmnopqrstuvwxyz"), possibly interspersed with
    nonsignificant blanks and/or hyphens.
 
-   {Note that those small letters are in a different type font than this 
+   {Note that those small letters are in a different type font than this
    sentence.}
 
-   b) A "list of notions" either is empty, or is a notion, or consists of a list 
-   of notions followed either by a "comma" (",") or by a comma followed by a 
+   b) A "list of notions" either is empty, or is a notion, or consists of a list
+   of notions followed either by a "comma" (",") or by a comma followed by a
    notion.
 
-   c) A production rule for a notion consists of that notion, possibly preceded by 
-   an "asterisk" ("*"), followed by a "colon" (":") and followed by a list of 
+   c) A production rule for a notion consists of that notion, possibly preceded by
+   an "asterisk" ("*"), followed by a "colon" (":") and followed by a list of
    notions, a "direct production" of that notion, and followed by a "point" (".").
 
    d) A "symbol" is a notion ending with 'symbol'.
 
-   e) A "production" of a given notion is either a direct production of that given 
+   e) A "production" of a given notion is either a direct production of that given
    notion or a list of notions obtained by replacing a second notion in a
    production of the given notion by a direct production of that second notion.
 
-   f) A "terminal production" of a notion is a production of that notion 
+   f) A "terminal production" of a notion is a production of that notion
    consisting of symbols and commas only.
 
-   {In the production rule 'variable-point numeral : integral part option, 
-   fractional part.' (5.1.2.1.b) of the strict language, 'integral part notion, 
-   fractional part' is a direct production of the notion 'variable-point 
-   numeral'. A terminal production of this same notion is 'digit zero symbol, 
-   point symbol, digit one symbol'. The notion 'digit zero symbol' is an example 
-   of a symbol. The line 'twas brillig and the slithy toves' is not a relevant 
-   notion of the strict language, in that it does not end with 'symbol' and no 
+   {In the production rule 'variable-point numeral : integral part option,
+   fractional part.' (5.1.2.1.b) of the strict language, 'integral part notion,
+   fractional part' is a direct production of the notion 'variable-point
+   numeral'. A terminal production of this same notion is 'digit zero symbol,
+   point symbol, digit one symbol'. The notion 'digit zero symbol' is an example
+   of a symbol. The line 'twas brillig and the slithy toves' is not a relevant
+   notion of the strict language, in that it does not end with 'symbol' and no
    production rule for it is given (1.1.5 Step 3, 4).}
 
 1.1.3. The syntax of the metalanguage
 
-   a) The production rules of the strict language are partly enumerated and partly 
-   generated with the aid of a "metalanguage" whose syntax consists of a set of 
-   production rules for "metanotions", i.e. nonempty sequences of "capital 
+   a) The production rules of the strict language are partly enumerated and partly
+   generated with the aid of a "metalanguage" whose syntax consists of a set of
+   production rules for "metanotions", i.e. nonempty sequences of "capital
    letters" ("ABCDEFGHIJKLMNOPQRSTUVWXYZ").
 
-   {NOTE THAT THOSE CAPITAL LETTERS ARE IN A DIFFERENT TYPE FONT THAN THIS 
+   {NOTE THAT THOSE CAPITAL LETTERS ARE IN A DIFFERENT TYPE FONT THAN THIS
    SENTENCE.}
 
-   b) A "list of metanotions" either is empty or is a notion, or consists of one 
-   or more metanotions separated, and possibly preceded and/or followed, by 
+   b) A "list of metanotions" either is empty or is a notion, or consists of one
+   or more metanotions separated, and possibly preceded and/or followed, by
    notions and/or blanks.
 
-   c) A production rule for a metanotion consists of that metanotion followed by a 
-   colon and followed by a colon and followed by a list of metanotions, a direct 
+   c) A production rule for a metanotion consists of that metanotion followed by a
+   colon and followed by a colon and followed by a list of metanotions, a direct
    production of that metanotion, and followed by a point.
 
-   d) A production of a given metanotion is either a direct production of that 
-   given metanotion or a list of metanotions obtained by replacing a second 
-   metanotion in a production of the given metanotion by a direct production of 
+   d) A production of a given metanotion is either a direct production of that
+   given metanotion or a list of metanotions obtained by replacing a second
+   metanotion in a production of the given metanotion by a direct production of
    that second metanotion.
 
-   e) A terminal production of a metanotion is a production of that metanotion 
+   e) A terminal production of a metanotion is a production of that metanotion
    which is a [change:notion->,possibly empty, sequence of small letters.]
 
-   {In the production rule 'TAG : LETTER.', derived from 1.2.1.1, 'LETTER' is a 
-   direct production of the metanotion 'TAG'. A particular production of the 
+   {In the production rule 'TAG : LETTER.', derived from 1.2.1.1, 'LETTER' is a
+   direct production of the metanotion 'TAG'. A particular production of the
    metanotion 'TAG' is the notion 'letter x' (see 1.2.1.m, n).
    [change:The->In the] production rule 'EMPTY: .' (1.2.1.i)
    [insert:, the metanotion "EMPTY"] has an empty direct production.}
 
 1.1.4. The production rules of the metalanguage
 
-    The production rules of the metalanguage are the rules obtained from the rules 
+    The production rules of the metalanguage are the rules obtained from the rules
     in Section 1.2 in the following steps:
 
     Step 1: If some rule contains one or more "semicolons" (";"), then it is
@@ -629,13 +629,112 @@ PP.4. References
       and including the colon, followed by the part of the original rule following
       its first semicolon, whereupon, Step 1 is taken again;
 
-    Step 2: A number of production rules for the metanotion 'ALPHA' {1.2.1.n} each 
+    Step 2: A number of production rules for the metanotion 'ALPHA' {1.2.1.n} each
       of whose direct productions is another small letter, may be added.
 
-    {For instance, the rule 'TAG : LETTER ; TAG LETTER ; TAG DIGIT.', from 
-    1.2.1.1 is replaced by the rules 'TAG : LETTER.' AND 'TAG : TAG LETTER ; TAG 
-    DIGIT.', and the second of these is replaced by the rules 'TAG : LETTER.' and 
-    'TAG : TAG LETTER ; TAG DIGIT.', and teh second of these is replaced by 
-    'TAG : TAG LETTTER.' and 'TAG : TAG DIGIT.' thus resulting in three rules from 
-    the original one. The reader may find it helpful to read ":" as "may be a", 
+    {For instance, the rule 'TAG : LETTER ; TAG LETTER ; TAG DIGIT.', from
+    1.2.1.1 is replaced by the rules 'TAG : LETTER.' AND 'TAG : TAG LETTER ; TAG
+    DIGIT.', and the second of these is replaced by the rules 'TAG : LETTER.' and
+    'TAG : TAG LETTER ; TAG DIGIT.', and teh second of these is replaced by
+    'TAG : TAG LETTTER.' and 'TAG : TAG DIGIT.' thus resulting in three rules from
+    the original one. The reader may find it helpful to read ":" as "may be a",
     "," as "followed by a" and ";" as "or a".}
+
+1.1.5. The production rules of the strict language
+
+   The production rules of the strict language are the rules obtained in the following steps from the
+   rules given in Chapters 2 up to 8 inclusive under Syntax:
+
+   Setp 1: Identical with Step 1 of 1.1.4;
+
+   Step 2: If a given rule now contains one or more sequence of capital letters, the this (these)
+     sequence(s) is (are) interpreted as (a) sequence(s) of the metanotions of Section 1.2 {The
+     metanotion of 1.2 have been chosen such that this interpretation is unique.}, and then for each
+     terminal production of such a metanotion, a new rule is obtained by replacing that metanotion,
+     throughout a copy of the given rule, by that terminal production, whereupon the given rule is
+     discarded and Step 2 is taken; otherwise, the given rule is a production rule of the strict
+     language.
+
+   Step 3: A number of production rules for the notions 'other [insert:mode] indication'
+     [insert:and other operators indice] {4.2.1.b, e, f} each of whose direct production is a
+     [change:symbol->basic token {3.0.1.a}] from any other symbol may be added.
+
+   Step 4: A number of production rules may be added for the notions 'other string item'
+     {5.3.1.b} each of whose direct productions is a symbol different from any character-token with
+     the restrictions that no other-comment-item is the comment-symbol and no other-string-item is
+     the quote-symbol.
+
+   {The rule 'actual LOWEPER bound : strict LOWPER bound.' derived from 7.1.1.r by Step 1 is used in
+   Step 2 to provide two production rules of the strict language, viz. 'actual lower bound : strict
+   lower bound.' and 'actual uppwer bound : strict uppwer bound.'. Note that 'actual lower bound :
+   strict uppwer bound.' is not a production rule of the strict language, since the replacement of
+   the metanotion 'LOWPER' by one of its productions must be consistent throughout. Since some
+   mentanotions have an infinite number of terminal productions, the number of notions of the strict
+   language is infinite and the number of production rules for a given notion may be infinite;
+   moreover, since some metanotions have terminal productions of infinite length, some notions are
+   infinitely long. For examples see 4.1.1. Some production rules obtained from a rule containing a
+   metanotion may be blind alleys in the sense that no production rule is given for some notion to
+   the right of the colon even though it is not a symbol.}
+
+
+1.1.6. The semantics of the strict language
+
+   a) A terminal production of a notion is considered as a linearly ordered sequence of symbols. This
+   order is called the "textual order", and "following" ("preceding") stands for "textually
+   immediately following" ("textually immediately preceding") in the rest of this Report
+   Typographical display features, such as blank space, change to a new line, and change to a new
+   page do not influence this order.
+
+   b) A sequence of symbols consisting of a second sequence of symbols preceded and/or followed by
+   (a) sequence(s) of symbols "contain" that second sequence of symbols.
+
+   c) Unless otherwise specified {d}, a "paranotion" at an occurrence not under "Syntax", not between
+   apostrophes and not within another paranotion stands for any terminal production of some notion; a
+   paranotion being either
+
+   i) a notion ending with 'symbol', [change:in which case->and] it then stands for itself {e.g.
+   "begin-symbol"}, or
+
+   ii) a notion whose production rule(s) do(es) not begin with an asterisk,
+   [change:in which case->and] it then stands for any terminal production of itself {e.g.,
+   "number-token" (3.0.3.b) stands for 'digit zero symbol', 'digit one symbol', 'digit three symbol',
+   'digit four symbol', 'digit five symbol', 'digit seven symbol, 'digit eight symbol', 'digit nine
+   symbol', 'point symbol' or 'times ten to the power symbol'}, or
+
+   iii) a notion whose production rule(s) do(es) begin with an asterisk, [change:in which case->and] it
+   then stands for any terminal production of any of its direct productions {e.g. "trimscript"
+   (8.4.1.1) stands for any terminal production of 'trimmer option' or 'subscript'.}, or
+
+   iv) a paranotion followed by "s", or a parnotion ending with "y" in which "y" has been replaced by
+   "ies", [change:in which case->and] it then stands for some number of the terminal productions stood
+   for by that paranotion {e.g. "trimscripts" stands for some number of terminal productions of
+   'trimmer option' and/or 'subscript', and "primaries" stands for some number of terminal productions
+   stood for by 'primary'.}, or
+
+   v) a paranotion whose first small letter has been replaced by the corresponding capital letter,
+   [change:in which case->and] it then stands for the terminal productions stood for by that paranotion
+   before the replacement {e.g. "Identifiers" stands for what 'identifiers' stands for}, or
+
+   vi) a paranotion in which a "mode", i.e. a terminal production of 'MODE', has been omitted,
+   [change:in which case->and] it then stands for any terminal production stood for by any paranotion
+   from which the given paranotion could be obtained by omitting a terminal production of 'MODE' {e.g.,
+   "slice" stands for any terminal production of 'MODE slice' (8.4.1.a), where "MODE" stands for any
+   terminal production of the metanotion 'MODE'.}.
+
+   {As an aid to the reader, paranotions, when not under Syntax or between apostrophes, are printed
+   with hyphens instead of spaces, As an additional aid, a number of superfluous rules beginning
+   with an asterisk have been included.}
+
+   d) When a paranotion is said to be a "constituent" of a second paranotion, then the first
+   paranotion stands  for any terminal production stood for by it according to 1.1.6.c which is
+   contained in a terminal production stood for by the second paranotion but not contained in a
+   terminal production stood for by either of these paranotions contained in that second terminal
+   production.
+
+   {e.g. j := 7 is a constituent assignation (8.8) of the assignation i := j := 1, but not of the
+   serial-statement (6.1.1.b) i := j := 1 ; k := 2.}
+
+   e) In sections 2 up to 8 under "Semantics", a meaning is associated with certain sequences of
+   symbols by means of sentences in the English language, as a series of processes (the
+   "elaboration" of those sequences of symbols as terminal production of given notions), each causing
+   a specific
