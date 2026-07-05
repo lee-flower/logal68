@@ -59,13 +59,13 @@ Table of Contents
            1.1.4. The production rules of the metalanguage
            1.1.5. The production rules of the strict language
            1.1.6. The semantics of the strict language
-           1.1.7. The extended language.
+           1.1.7. The extended language
            1.1.8. The representation language
        1.2. The metaproduction rules
-           1.2.1. Metaproduction rules of modes.
-           1.2.2. Metaproduction rules associated with modes.
-           1.2.3. Metaproduction rules associated with phrases.
-           1.2.4. Metaproduction rules associated with formulas.
+           1.2.1. Metaproduction rules of modes
+           1.2.2. Metaproduction rules associated with modes
+           1.2.3. Metaproduction rules associated with phrases
+           1.2.4. Metaproduction rules associated with formulas
            1.2.5. Other metaproduction rules
        1.3. Pragmatics
    2. The computer and the program
@@ -737,4 +737,263 @@ PP.4. References
    e) In sections 2 up to 8 under "Semantics", a meaning is associated with certain sequences of
    symbols by means of sentences in the English language, as a series of processes (the
    "elaboration" of those sequences of symbols as terminal production of given notions), each causing
-   a specific
+   a specific effect. Any of these processes may be replaced by any process
+   which causes the same effect.
+
+   f) The "preelaboration" of a sequence of symbols as a terminal production
+   of a given notion consists of its elaboration as terminal producttion of
+   the notion which is a direct production of the given notion and of which it
+   is a terminal production; except as otherwise specified, the elaboration of
+   a sequence of symbols as terminal production of a given notion is its
+   preelaboration as terminal production of that notion.
+
+   {e.g. the elaboration of random as a fitted-real-cohesion is its
+   elaboration as a called-real-cohesion (8.2.0.1.e).}
+
+   g) If something is left undefined or is said to be undefined, then this
+   means that it is not [change:defined->determined] by this Report alone, and
+   that, for its [change:definition->determination], information from outside
+   this Report alone, and that, for its [change:definition->determination],
+   information from outside this Report has to be taken into account.
+
+1.1.7. The extended language
+
+   The extended language encompasses the strict language; i.e. a program in
+   the strict language, possibly subjected to a number of notational changes
+   by virtue of "extensions" given in Chapter 9 is a program in the extended
+   language and has the same meaning.
+
+   {e.g. real x, y, z means the same as (real x, real y, real z) by 9.2.c and
+   9.2.d.}
+
+1.1.8. The representation language
+
+   a) The representation language represents the extended language; i.e. a
+   program in the extended language, in which all symbols are replaced certain
+   typographical marks by virtue of "representations", given in Section
+   [xref:3.1.1], and in which all commas {commas, not comma-symbols} are
+   deleted, is a program in the representation language and has the same
+   meaning.
+
+   b) Each version of the language in which representations are used which are
+   sufficiently close to the given representations to be recognized without
+   further elucidation is also a representation language. A version of the
+   language in which notations or representations are used which are not
+   obviously associated with those defined here but bear a one-to-one
+   relationship with them, is a "publication language" or "hardware language"
+   {i.e. a version of the language suited to the supposed preference of the
+   human or mechanical interpreter of the language}.
+
+   {e.g., [underlined:begin], [bold:begin] and 'BEGIN' are all
+   representations of the begin-symbol in the representation language.}
+
+1.2. The metaproduction rules
+
+1.2.1. Metaproduction rules of modes
+
+   a) MODE : NONUNITED ; UNITED.
+
+   b) NOUNITED : TYPE ; PREFIX MODE.
+
+   c) TYPE : PLAIN ; structured with FIELDS ; PROCEDURE ; format.
+
+   d) PLAIN : INTREAL ; boolean ; character.
+
+   e) INTREAL : INTEGRAL ; REAL.
+
+   f) INTEGRAL : LONGSETY integral.
+
+   g) REAL : LONGSETY real.
+
+   h) LONGSETY : long LONGSETY ; EMPTY.
+
+   i) EMPTY : .
+
+   j) FIELDS : a FIELD ; FIELDS and a FIELD.
+
+   k) FIELD : MODE named TAG.
+
+   l) TAG : LETTER ; TAG LETTER ; TAG DIGIT.
+
+   m) LETTER : letter ALPHA.
+
+   n) ALPHA : a ; b ; c ; d ; e ; f ; g ; h ; i ; j ; k ; l ; m ; n ; o ; p ;
+   q ; r ; s ; t ; u ; v ; w ; x ; y ; z.
+
+   o) DIGIT : digit zero ; digit FIGURE.
+
+   p) FIGURE : one ; two ; three ; four ; five ; six ; seven ; eight ; nine.
+
+   q) PROCEDURE : procedure PARAMETY DELIVETY.
+
+   r) PARAMETY : with PARAMETERS ; EMPTY.
+
+   s) PARAMETERS : a PARAMETER ; PARAMETERS and a PARAMETER.
+
+   t) PARAMETER : MODE parameter.
+
+   u) DELIVETY : delivering a MODE ; EMPTY.
+
+   v) PREFIX : row of ; reference to.
+
+   w) UNITED : union of MODES mode.
+
+   x) MODES : MODE ; MODES and MODE.
+
+   {The reader may find it helpful to note that a metanotion ending is 'ETY'
+   always has an empty production.}
+
+1.2.2. Metaproduction rules associated with modes
+
+   a) PRIMITIVE : integral ; real ; boolean ; character ; format.
+
+   b) ROWS : row of ; row of ROWS.
+
+   c) ROWSETY : ROWS ; EMPTY.
+
+   d) ROWWSETY : ROWSETY.
+
+   e) NONROW : TYPE ; reference to MODE ; UNITED.
+
+   f) REFETY : reference to ; EMPTY.
+
+   g) NONREF : TYPE ; row of MODE ; UNITED.
+
+   h) NONPROC : PLAIN ; structured with FIELDS ; procedure with PARAMETERS
+   DELIVETY ; row of MODE ; UNITED ; reference to NONPROC.
+
+   i) LMODE : MODE.
+
+   j) RMODE : MODE.
+
+   k) MODETY : MODE ; EMPTY.
+
+   l) LMODESETY : MODES and ; EMPTY.
+
+   m) RMODESETY : and MODES ; EMPTY.
+
+   n) LFIELDSA : FIELDS and a ; a.
+
+   o) COMPLEX : structured with a real named letter r letter e and a real
+   named letter i letter m.
+
+   q) STRING : row of character.
+
+   r) BITS : row of boolean.
+
+   s) MABEL : MODE ; label.
+
+1.2.3. Metaproduction rules associated with phrases
+
+   a) PHRASE : declaration ; CLAUSE.
+
+   b) CLAUSE : statement ; MODE expression.
+
+   c) SOME : serial ; unitary ; CLOSED ; choice ; THELSE.
+
+   d) THELSE : then ; else.
+
+   e) CLOSED : closed ; collateral ; conditional.
+
+   f) COERCETY : COERCED ; EMPTY.
+
+   g) COERCED : HIPETY FORCED.
+
+   h) FORCED : adapted ; adjusted ; arrayed ; called ; depressed ; expressed ;
+   fitted ; peeled ; united ; widened.
+
+   i) FORCETY : FORCED ; EMPTY.
+
+   j) HIPETY : hip EMPTY.
+
+1.2.4. Metaproduction rules associated with formulas
+
+   a) COERCEND : MODETY FORM.
+
+   b) FORM : ADIC formula ; cohesion ; confrontation.
+
+   c) ADIC : PRIORITY ; monadic.
+
+   d) PRIORITY : priority NUMBER.
+
+   e) NUMBER : one ; TWO ; THREE ; FOUR ; FIVE ; SIX ; SEVEN ; EIGHT ; NINE.
+
+   f) TWO : one plus one.
+
+   g) THREE : TWO plus one.
+
+   h) FOUR : THREE plus one.
+
+   i) FIVE : FOUR plus one.
+
+   j) SIX : FIVE plus one.
+
+   k) SEVEN : SIX plus one.
+
+   l) EIGHT : SEVEN plus one.
+
+   m) NINE : EIGHT plus one.
+
+   n) OPERATIVE : procedure with a RMODE parameter DELIVETY ; procedure with a
+   LMODE parameter and a RMODE parameter DELIVETY.
+
+1.2.5. Other metaproduction rules
+
+   a) VIRACT : virtual ; actual.
+
+   b) VICTAL : VIRACT ; formal.
+
+   c) LOWPER : lower ; upper.
+
+   d) ALEPH : ALEPH letter f.
+
+   e) ANY : sign ; zero ; digit ; point ; exponent ; complex ; character ;
+   suppressible ANY ; replicatable ANY.
+
+   f) NOTION : ALPHA ; NOTION ALPHA.
+
+   g) SEPARATORETY : comma symbol ; go on symbol ; completer ; sequencer ;
+   EMPTY.
+
+   h) SELERATOR : selection ; selector ; declarator.
+
+   {Rule f implies that all notions ([xref:1.1.2.a]) are productions
+   ([xref:1.1.3.d]) of the metanotion ([xref:1.1.3.a]) 'NOTION'; for the use
+   of this metanotion, see [xref: 3.0.1.b, c, d, e, f]. Rule d yields an
+   infinite sequence; for the use of this metanotion, see [xref:5.5.1.6.a].}
+
+       {"Wll 'slithy' means 'lithe' and 'slimy'. ...
+        You see it's like a portmanteau -- there are
+        two meanings packed into one word."
+        Through the Looking Glass,     Lewis Carroll.}
+
+1.3. Pragmatics
+
+       {Merely corroborative detail, intended to
+        give artistic verisimilitude to an otherwise
+        bald and unconvincing narrative.
+        Mikado,                        W.S. Gilbert.}
+
+   Scattered throughout this Report are "pragmatic" remarks included between
+   the braces { and }. These do not form part of the definition of the
+   language but are intended to help the reader to understand the implication
+   of the defintions and to find corresponding sections.
+
+   {Some of these pragmatic remarks are examples in the representation
+   language. In these examples, identifiers occur out of context from their
+   defining occurrences. Unless otherwise specified, these context from their
+   defining occurrences. Unless otherwise specified, these occurrences
+   identify those in the identity-declarations of the standard-declarations
+   in Chapter [xref:10] (e.g. random from [xref:10.3.k] or pi from
+   [xref:10.3.a])
+   or those in:
+       int i, j, k, m, n ; real a, b, x, y ; bool p, q, overflow ; char c;
+       format f ; bits t ; string s ; compl w, z ;
+       ref real xx, yy ; [1:n] real x1, y1 ; [1:m, 1:n] real x2 ;
+       [1:n, 1:n] real y2 ; [1:n] int i1 ;
+       proc x or y = ref real expr(random < .5 | x | y) ;
+       proc ncos = (int i) real : cos(2 × pi × i/n) ;
+       proc nsin = (int i) real : sin(2 × pi × i/n) ;
+       proc g = (real u) real : (arctan(u) - a + u - 1) ;
+       proc stop = expr(l:l) ;
+       exit: princeton: grenoble: kootwijk: warsaw: zandvoort: amsterdam : x :=}
