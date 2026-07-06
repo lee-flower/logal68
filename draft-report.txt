@@ -12,8 +12,8 @@ several industries.
 DRAFT REPORT ON THE ALGORITHMIC LANGUAGE - ALGOL 68
 
                A. VAN WIJNGAARDEN (EDITOR)
-               B. J. MAILLOUX, J. E. L. PECK
-               AND C. H. A. KOSTER
+               B.J. MAILLOUX, J.E.L. PECK
+               AND C.H.A. KOSTER
 
 COMMISSIONED BY
 WORKING GROUP 2.1 ON ALGOL
@@ -71,63 +71,63 @@ Table of Contents
    2. The computer and the program
        2.1. Syntax
        2.2. Terminology
-           2.2.1. Objects.
-           2.2.2. Relationships.
+           2.2.1. Objects
+           2.2.2. Relationships
            2.2.3. Values
-               2.2.3.1. Plain rules.
-               2.2.3.2. Structured values.
-               2.2.3.3. Multiple values.
-               2.2.3.4. Routines and formats.
-               2.2.3.5. Names.
-           2.2.4. Modes and scopes.
+               2.2.3.1. Plain rules
+               2.2.3.2. Structured values
+               2.2.3.3. Multiple values
+               2.2.3.4. Routines and formats
+               2.2.3.5. Names
+           2.2.4. Modes and scopes
                2.2.4.1. Modes
-               2.2.4.2. Scopes, inner and outer scopes.
+               2.2.4.2. Scopes, inner and outer scopes
            2.2.5. Actions
        2.3. Semantics
    3. Basic tokens and general constructions
        3.0. Syntax
-           3.0.1. Introduction.
-           3.0.2. Letter tokens.
-           3.0.3. Denotation tokens.
-           3.0.4. Action tokens.
-           3.0.5. Declaration tokens.
-           3.0.6. Syntactic tokens.
-           3.0.7. Sequencing tokens.
-           3.0.8. Hip tokens.
+           3.0.1. Introduction
+           3.0.2. Letter tokens
+           3.0.3. Denotation tokens
+           3.0.4. Action tokens
+           3.0.5. Declaration tokens
+           3.0.6. Syntactic tokens
+           3.0.7. Sequencing tokens
+           3.0.8. Hip tokens
            3.0.9. Extra tokens and comments
        3.1. Symbols
-           3.1.1. Representations.
+           3.1.1. Representations
            3.1.2. Remarks
    4. Identification and context conditions
        4.1. Identifiers
-           4.1.1. Syntax.
+           4.1.1. Syntax
            4.1.2. Identification of identifiers
        4.2. Indications
-           4.2.1. Syntax.
+           4.2.1. Syntax
            4.2.2. Identification of indications
        4.3. Operators
-           4.3.1. Syntax.
+           4.3.1. Syntax
            4.3.2. Identification of operators
        4.4. Context conditions
-           4.4.1. The identification condition.
-           4.4.2. The mode conditions.
+           4.4.1. The identification condition
+           4.4.2. The mode conditions
            4.4.3. The uniqueness conditions
    5. Denotations
        5.1. Plain denotations
-           5.1.1. Integral denotations.
-           5.1.2. Real denotations.
-           5.1.3. Boolean denotations.
+           5.1.1. Integral denotations
+           5.1.2. Real denotations
+           5.1.3. Boolean denotations
        5.2. Row of boolean denotations
        5.3. Row of character denotations
        5.4. Routine denotations
        5.5. Format denotations
-           5.5.1. Syntax.
-               5.5.1.1. Integral patterns.
-               5.5.1.2. Real patterns.
-               5.5.1.3. Boolean patterns.
-               5.5.1.4. Complex patterns.
-               5.5.1.5. String patterns.
-               5.5.1.6. Transformats.
+           5.5.1. Syntax
+               5.5.1.1. Integral patterns
+               5.5.1.2. Real patterns
+               5.5.1.3. Boolean patterns
+               5.5.1.4. Complex patterns
+               5.5.1.5. String patterns
+               5.5.1.6. Transformats
            5.5.2. Semantics
    6. Phrases
        6.1. Serial phrases
@@ -144,12 +144,12 @@ Table of Contents
    8. Unitary expressions
        8.1. Formulas
        8.2. Coercends
-           8.2.1. Unaccompanied calls.
-           8.2.2. Expressed coercends.
-           8.2.3. Depressed coercends.
-           8.2.4. United coercends.
-           8.2.5. Widened coercends.
-           8.2.6. Arrayed coercends.
+           8.2.1. Unaccompanied calls
+           8.2.2. Expressed coercends
+           8.2.3. Depressed coercends
+           8.2.4. United coercends
+           8.2.5. Widened coercends
+           8.2.6. Arrayed coercends
        8.3. Primaries
        8.4. Slices
        8.5. Generators
@@ -167,31 +167,31 @@ Table of Contents
    10. Standard declarations
        10.1. Environment enquiries
        10.2. Standard priorities and operations
-           10.2.0. Standard priorities.
-           10.2.1. Operations and boolean operands.
-           10.2.2. Operations on integral operands.
-           10.2.3. Operations on real operands.
-           10.2.4. Operations on arithmetic operands.
-           10.2.5. Complex structures and associated operations.
-           10.2.6. Bit rows and associated operations.
-           10.2.7. Operations on character operands.
-           10.2.8. String mode and associated operations.
+           10.2.0. Standard priorities
+           10.2.1. Operations and boolean operands
+           10.2.2. Operations on integral operands
+           10.2.3. Operations on real operands
+           10.2.4. Operations on arithmetic operands
+           10.2.5. Complex structures and associated operations
+           10.2.6. Bit rows and associated operations
+           10.2.7. Operations on character operands
+           10.2.8. String mode and associated operations
            10.2.9. Operations combined with assignations
        10.3. Standard mathematical constants and functions
        10.4. Synchronization operations
        10.5. Transput declarations
-           10.5.0. Transput modes straightening.
-               10.5.0.1. Transput modes.
-               10.5.0.2. Straightening.
-           10.5.1. Channels and files.
+           10.5.0. Transput modes straightening
+               10.5.0.1. Transput modes
+               10.5.0.2. Straightening
+           10.5.1. Channels and files
                10.5.1.1. Channels
-               10.5.1.2. Files.
-           10.5.2. Formatless output.
-           10.5.3. Formatless input.
-           10.5.4. Formatted output.
-           10.5.5. Formatted input.
-           10.5.6. Binary output.
-           10.5.7. Binary input.
+               10.5.1.2. Files
+           10.5.2. Formatless output
+           10.5.3. Formatless input
+           10.5.4. Formatted output
+           10.5.5. Formatted input
+           10.5.6. Binary output
+           10.5.7. Binary input
    11. Examples
        11.1. Complex square root
        11.2. Innerproduct 1
@@ -208,16 +208,16 @@ Table of Contents
    12. Glossary
    EE. Ephemeral Epilogue
        EE.1. Errata
-           EE.1.1. Syntax.
-           EE.1.2. Representations.
+           EE.1.1. Syntax
+           EE.1.2. Representations
            EE.1.3. Semantics
        EE.2. Correspondence with the Editor
-           EE.2.1. Example of a letter to the Editor.
-           EE.2.2. Reply by the Editor to the letter in EE.2.1.
-           EE.2.3. Second example of a letter to the Editor.
-           EE.2.4. Reply option by the Editor to the letter in EE.2.3.
-           EE.2.5. Third example of a letter to the Editor.
-           EE.2.6. Reply by the Editor to the letter in EE.2.5.
+           EE.2.1. Example of a letter to the Editor
+           EE.2.2. Reply by the Editor to the letter in EE.2.1
+           EE.2.3. Second example of a letter to the Editor
+           EE.2.4. Reply option by the Editor to the letter in EE.2.3
+           EE.2.5. Third example of a letter to the Editor
+           EE.2.6. Reply by the Editor to the letter in EE.2.5
 
 PP. Provisional Prologue
 
@@ -228,14 +228,14 @@ PP.1. History of the Draft Report
 
    a) Working Group 2.1 on ALGOL of the International Federation for Information
    Processing has discussed the development of "ALGOL X", a successor to ALGOL 60
-   [3] sinch 1963. At its meeting in Princeton in May 1965, WG 2.1 invited written
-   description of the language based on the previous discussions. At the meeting
-   near Grenoble in October 1965, three reports describing more or less complete
-   languages were amongst the contributions, by Niklaus Wirth [5], by Gerhard
-   Seegmüller [4] and by Aad van Wijngaarden [6]. In [4] and [5], the
-   descriptional technique of [3] was used, whereas [6] featured a new technique
-   for language design and defintion. Another significant contribution was a paper
-   by Tony Hoare [2].
+   [3] since 1963. At its meeting in Princeton in May 1965, WG 2.1 invited written
+   descriptions of the language based on the previous discussions. At the 
+   meeting near Grenoble in October 1965, three reports describing more or
+   less complete languages were amongst the contributions, by Niklaus Wirth
+   [5], by Gerhard Seegmüller [4] and by Aad van Wijngaarden [6]. In [4] and
+   [5], the descriptional technique of [3] was used, whereas [6] featured a
+   new technique for language design and defintion. Another significant
+   contribution was a paper by Tony Hoare [2].
 
    b) At meetings in Kootwijk in April 1966, Warsaw in October 1966 and Zandvoort
    near Amsterdam in May 1967, a number of successive approximations to a final
@@ -271,6 +271,7 @@ PP.2. Membership of the Working Group
    I.O. Kerner, P.J. Landin, S.S. Lavrov, H. Leroy, J. Loeckx, B.J. Mailloux,
    A. Mazurkiewicz, J. McCarthy, J.N. Merner, S. Moriguti, P. Naur, M. Nivat,
    M. Pacelli, M. Paul, J.E.L. Peck, W.L. van der Poel (Chairman), B. Randell,
+   D.T. Ross, K.Samelson, G. Seegmüller, W.M. Turski (Secretary),
    A. van Wijngaarden, N. Wirth, M. Woodger and N. Yoneda.
 
 PP.3. Distribution of the Draft Report
@@ -289,19 +290,20 @@ PP.3. Distribution of the Draft Report
        2e Boerhaavestraat 49,
        AMSTERDAM-O, HOLLAND.
 
-   b) All remarks will be considered, but not neccessarily individually answered.
+   b) All remarks will be considered, but not necessarily individually answered.
    If they are received in time and if they seem relevant, then they will be taken
    into account in drafting the final Report, which will be submitted for approval
    to WG 2.1, Technical Committee 2 on Programming Languages and the General
    Assembly of IFIP.
 
-   c) It is pointed out that anyone, even an author, is invited to send remarks,
+   c) It is pointed out that anyone, even an author, is invited to send
+   remarks. In order to make it all possible to review all incoming remarks,
    one is, however, requested to use, as far as feasible, the method of indicating
    errata given in the Ephemeral Epilogue; this method will be clear after reading
    at least a part of the Draft Report.
 
    d) Before reading all of the Draft Report, one should first read
-   Sections EE 2.5, 6.
+   Sections «ref:EE.2.5», «ref:EE.2.6».
 
 PP.4. References
 
@@ -324,14 +326,14 @@ PP.4. References
 [6] A. van Wijngaarden, Orthogonal Design and Description of a Formal
     Language, Mathematisch Centrum, Amsterdam, MR 76, October 1965.
 
-[7] A. van Wijngaarden and B.J. Mailloux, A Draft Report for the
+[7] A. van Wijngaarden and B.J. Mailloux, A Draft Proposal for the
     Algorithmic Language ALGOL X, WG  2.1 Working Paper, October 1966.
 
-[8] A. van Wijngaarden, B.J. Mailloux and J.E.L Peck, A Draft Proposal
+[8] A. van Wijngaarden, B.J. Mailloux and J.E.L. Peck, A Draft Proposal
     for the Algorithmic Language ALGOL 67,
     Mathematisch Centrum, Amesterdam, MR 88, May 1967.
 
-[9] A. van Wijngaarden, B.J. Mailloux and J.E.L Peck, A Draft Proposal
+[9] A. van Wijngaarden, B.J. Mailloux and J.E.L. Peck, A Draft Proposal
     for the Algorithmic Language ALGOL 68,
     Mathematisch Centrum, Amesterdam, MR 92, November 1967.
 
@@ -349,7 +351,7 @@ PP.4. References
    students.
 
    c) The member of the Group, influenced by several years of experience with
-   ALGOL 60and other programming languages, hope that the following has been
+   ALGOL 60 and other programming languages, hope that the following has been
    achieved:
 
 0.1.1. Completeness and clarity of description
@@ -376,22 +378,22 @@ PP.4. References
 
    ALGOL 68 allows the programmer to specify programs which can be run efficiently
    on present-day computers and yet to do not require sophisticated and
-   time-consuming optimization features of a compiler; see e.g. 11.8.
+   time-consuming optimization features of a compiler; see e.g. «ref:11.8».
 
 0.1.4.1. Static mode checking
 
    The syntax of ALGOL 68 is such that no mode checking during run time is
-   necessary except during the elaboration of conformity-relations {8.9} the use
-   of which is required only in those cases in which the programmer explicitly
-   makes use of the flexibility offered by the united mode feature.
+   necessary except during the elaboration of conformity-relations {«ref:8.9»}
+   the use of which is required only in those cases in which the programmer
+   explicitly makes use of the flexibility offered by the united mode feature.
 
 0.1.4.2. Independent compilation
 
-   ALGOL 68 has been designed such that the main line programs and procedures can
-   be compiled independently of one another without loss of object program
+   ALGOL 68 has been designed such that the main line programs and procedures
+   can be compiled independently of one another without loss of object program
    efficiency, provided that during each such independent compilation
    specification of the mode of all nonlocal quantities is provided; see the
-   remarks after 2.3.c.
+   remarks after «ref:2.3.c».
 
 0.1.4.3. Loop optimization
 
@@ -423,11 +425,11 @@ PP.4. References
    then it is of one of several lengths, or it is of boolean or character mode.
 
    c) In ALGOL 60, composition of values is possible into arrays, whereas in ALGOL
-   68, in addition to such "multiple" values, also "structured" values, compose
-   of values of possibly different modes, are defined and manipulated. An example
-   of a multiple value is a character array, which corresponds approximately to
-   the ALGOL 60 string; examples of structured values are complex numbers and
-   symbolic formulas.
+   68, in addition to such "multiple" values, also "structured" values,
+   composed of values of possibly different modes, are defined and
+   manipulated. An example of a multiple value is a character array, which
+   corresponds approximately to the ALGOL 60 string; examples of structured
+   values are complex numbers and symbolic formulae.
 
    d) In ALGOL 68, the concept of a "name" is introduced, i.e. a value which is
    said to "refer to" another value; such a name-value pair corresponds to the
@@ -436,15 +438,15 @@ PP.4. References
 
    e) The ALGOL 60 concept of a procedure body is generalized in ALGOL 68 to the
    concept "routine", which also includes the formal parameters, and which is
-   itself a value and therefore can be manipulated like any other values; the
-   ALGOL 69 concept "format" has no ALGOL 60 counterpart.
+   itself a value and therefore can be manipulated like any other value; the
+   ALGOL 68 concept "format" has no ALGOL 60 counterpart.
 
    f) In contrast with plain values and multiple and structured values composed of
    plain values only, the significance of a name, routine or format or of a
    multiple or structured value composed of names, routines or formats, possibly
-   amongst other values, is, in general dependent on the context in which it
-   appears. Therefore, the use of names, routines and formats in subject to some
-   natural restrictions related to their "scope".
+   amongst other values, is, in general, dependent on the context in which it
+   appears. Therefore, the use of names, routines and formats is subject to
+   some natural restrictions related to their "scope".
 
 0.2.2. Declarations in ALGOL 68
 
@@ -458,20 +460,19 @@ PP.4. References
    b) Moreover, in ALGOL 68, a "mode-declaration" permits the construction of new
    modes from already existing one. In particular, the modes of multiple values
    and structured values may be defined this way; in addition, the union of modes
-   may be defined for use [insert:e.g.] in an identity-declaration lowing each
-   value referred to by a given name to be of one of the
-   [change:netituent->ember] modes.
+   may be defined for use e.g. in an identity-declaration lowing each
+   value referred to by a given name to be of one of the ember modes.
 
    c) Finally, in ALGOL 68, a "priority-declaration" and an
    "operation-declaration" permit the introduction of new oeprators, the
-   definition [miss] their operation and the extension or revision of the class of
-   [miss] erands applicable to already established operators.
+   definition of their operation and the extension or revision of the class of
+   operands applicable to already established operators.
 
 0.2.3. Dynamic storage allocation in ALGOL 68
 
     Whereas ALGOL 60 (apart from the so-called "own dynamic arrays") implies
     "stack"-oriented storage-allocation regime, sufficient to cope with a
-    syntatically (i.e. at compile time) determined number of values, ALGOL 68
+    statically (i.e. at compile time) determined number of values, ALGOL 68
     provides, in addition, the ability to generate a dynamically (i.e. at run
     time) determined number of values, which ability implies the use of
     additional, well established, storage-allocation techniques.
@@ -480,9 +481,9 @@ PP.4. References
 
    Whereas, in ALGOL 60, statements are "executed consecutively", in ALGOL 68
    "phrases" are "elaborated serially" or "collaterally". This last facility is
-   conductive to more efficient object programs under many facilities for parallel
-   programming, though restricted to the essentials [miss] view of the
-   none-too-advanced state of the art, have been introduced.
+   conducive to more efficient object programs under many circumstances for
+   parallel programming, though restricted to the essentials in view of
+   the none-too-advanced state of the art, have been introduced.
 
 0.2.5. Standard declarations in ALGOL 68
 
@@ -505,9 +506,9 @@ PP.4. References
    array but also of subarrays with the same or any smaller dimensionality and
    with possibly altered bounds.
 
-   c) ALGOL 68 provides not only the multiple values mentioned in 0.2.1.c, but
-   also "collateral-expressions" which serve to compose these values from other,
-   simpler values.
+   c) ALGOL 68 provides not only the multiple values mentioned in
+   «ref:0.2.1.c», but also "collateral-expressions" which serve to compose
+   these values from other, simpler values.
 
    d) The ALGOL 60 for statement is modified into a more concise and efficient
    "repetitive statement".
@@ -516,7 +517,7 @@ PP.4. References
    a "conditional-clause", are improved by requiring them to end with a closing
    symbol whereby the two alternative clauses admit the same syntactic
    possibilities. Moreover, the conditional-clause is generalized into a "case"
-   clause which allows the efficient [change:selection->excerption] from an
+   clause which allows the efficient excerption from an
    arbitrary number of clauses depending on the value of an integral expression.
 
    f) Some less successful ALGOL 60 concepts, such as own quantities and integer
@@ -538,9 +539,10 @@ PP.4. References
 
 1.1.1. The strict, extended and representation languages
 
-   a) ALGOL 68 is a language in which "program" can be formulated for "computers",
-   i.e. "automata" or "human beings". It is defined in three stages, the "strict
-   languge", "extended language" and "representation language".
+   a) ALGOL 68 is a language in which "programs" can be formulated for
+   "computers", i.e. "automata" or "human beings". It is defined in three
+   stages, the "strict languge", "extended language" and "representation
+   language".
 
    b) For the definition partly the "English language", and partly a "formal
    language" is used. In both languages, and also in the strict language and the
@@ -551,8 +553,8 @@ PP.4. References
 
    a) The strict language is defined by means of a syntax and semantics. This
    syntax is a set of "production rules" for "notions", i.e. nonempty sequences of
-   "small letters" ("abcdefghijklmnopqrstuvwxyz"), possibly interspersed with
-   nonsignificant blanks and/or hyphens.
+   "small letters" ("«tt:abcdefghijklmnopqrstuvwxyz»"), possibly interspersed
+   with nonsignificant blanks and/or hyphens.
 
    {Note that those small letters are in a different type font than this
    sentence.}
@@ -575,20 +577,21 @@ PP.4. References
    consisting of symbols and commas only.
 
    {In the production rule 'variable-point numeral : integral part option,
-   fractional part.' (5.1.2.1.b) of the strict language, 'integral part notion,
-   fractional part' is a direct production of the notion 'variable-point
-   numeral'. A terminal production of this same notion is 'digit zero symbol,
-   point symbol, digit one symbol'. The notion 'digit zero symbol' is an example
-   of a symbol. The line 'twas brillig and the slithy toves' is not a relevant
-   notion of the strict language, in that it does not end with 'symbol' and no
-   production rule for it is given (1.1.5 Step 3, 4).}
+   fractional part.' («ref:5.1.2.1.b») of the strict language, 'integral part
+   notion, fractional part' is a direct production of the notion
+   'variable-point numeral'. A terminal production of this same notion is
+   'digit zero symbol, point symbol, digit one symbol'. The notion 'digit zero
+   symbol' is an example of a symbol. The line 'twas brillig and the slithy
+   toves' is not a relevant notion of the strict language, in that it does not
+   end with 'symbol' and no production rule for it is given
+   («ref:1.1.5 Step 3», «ref:1.1.5 Step 4»).}
 
 1.1.3. The syntax of the metalanguage
 
    a) The production rules of the strict language are partly enumerated and partly
    generated with the aid of a "metalanguage" whose syntax consists of a set of
    production rules for "metanotions", i.e. nonempty sequences of "capital
-   letters" ("ABCDEFGHIJKLMNOPQRSTUVWXYZ").
+   letters" ("«tt:ABCDEFGHIJKLMNOPQRSTUVWXYZ»").
 
    {NOTE THAT THOSE CAPITAL LETTERS ARE IN A DIFFERENT TYPE FONT THAN THIS
    SENTENCE.}
@@ -607,13 +610,14 @@ PP.4. References
    that second metanotion.
 
    e) A terminal production of a metanotion is a production of that metanotion
-   which is a [change:notion->,possibly empty, sequence of small letters.]
+   which is a notion, possibly empty, sequence of small letters.
 
-   {In the production rule 'TAG : LETTER.', derived from 1.2.1.1, 'LETTER' is a
-   direct production of the metanotion 'TAG'. A particular production of the
-   metanotion 'TAG' is the notion 'letter x' (see 1.2.1.m, n).
-   [change:The->In the] production rule 'EMPTY: .' (1.2.1.i)
-   [insert:, the metanotion "EMPTY"] has an empty direct production.}
+   {In the production rule '«tt:TAG : LETTER.»', derived from «ref:1.2.1.1», 
+   '«tt:LETTER»' is a direct production of the metanotion '«tt:TAG»'.
+   A particular production of the metanotion '«tt:TAG»' is the notion
+   '«tt:letter x»' (see «ref:1.2.1.m», «ref:1.2.1.n»). In the production rule
+   '«tt:EMPTY: .»' («ref:1.2.1.i»), the metanotion "«tt:EMPTY»" has an empty
+   direct production.}
 
 1.1.4. The production rules of the metalanguage
 
@@ -655,9 +659,9 @@ PP.4. References
      discarded and Step 2 is taken; otherwise, the given rule is a production rule of the strict
      language.
 
-   Step 3: A number of production rules for the notions 'other [insert:mode] indication'
-     [insert:and other operators indice] {4.2.1.b, e, f} each of whose direct production is a
-     [change:symbol->basic token {3.0.1.a}] from any other symbol may be added.
+   Step 3: A number of production rules for the notions 'other mode indication'
+     and other operators indice {4.2.1.b, e, f} each of whose direct production is a
+     basic token {3.0.1.a} from any other symbol may be added.
 
    Step 4: A number of production rules may be added for the notions 'other string item'
      {5.3.1.b} each of whose direct productions is a symbol different from any character-token with
@@ -692,31 +696,31 @@ PP.4. References
    apostrophes and not within another paranotion stands for any terminal production of some notion; a
    paranotion being either
 
-   i) a notion ending with 'symbol', [change:in which case->and] it then stands for itself {e.g.
+   i) a notion ending with 'symbol', and it then stands for itself {e.g.
    "begin-symbol"}, or
 
    ii) a notion whose production rule(s) do(es) not begin with an asterisk,
-   [change:in which case->and] it then stands for any terminal production of itself {e.g.,
+   and it then stands for any terminal production of itself {e.g.,
    "number-token" (3.0.3.b) stands for 'digit zero symbol', 'digit one symbol', 'digit three symbol',
    'digit four symbol', 'digit five symbol', 'digit seven symbol, 'digit eight symbol', 'digit nine
    symbol', 'point symbol' or 'times ten to the power symbol'}, or
 
-   iii) a notion whose production rule(s) do(es) begin with an asterisk, [change:in which case->and] it
+   iii) a notion whose production rule(s) do(es) begin with an asterisk, and it
    then stands for any terminal production of any of its direct productions {e.g. "trimscript"
    (8.4.1.1) stands for any terminal production of 'trimmer option' or 'subscript'.}, or
 
    iv) a paranotion followed by "s", or a parnotion ending with "y" in which "y" has been replaced by
-   "ies", [change:in which case->and] it then stands for some number of the terminal productions stood
+   "ies", and it then stands for some number of the terminal productions stood
    for by that paranotion {e.g. "trimscripts" stands for some number of terminal productions of
    'trimmer option' and/or 'subscript', and "primaries" stands for some number of terminal productions
    stood for by 'primary'.}, or
 
    v) a paranotion whose first small letter has been replaced by the corresponding capital letter,
-   [change:in which case->and] it then stands for the terminal productions stood for by that paranotion
+   and it then stands for the terminal productions stood for by that paranotion
    before the replacement {e.g. "Identifiers" stands for what 'identifiers' stands for}, or
 
    vi) a paranotion in which a "mode", i.e. a terminal production of 'MODE', has been omitted,
-   [change:in which case->and] it then stands for any terminal production stood for by any paranotion
+   and it then stands for any terminal production stood for by any paranotion
    from which the given paranotion could be obtained by omitting a terminal production of 'MODE' {e.g.,
    "slice" stands for any terminal production of 'MODE slice' (8.4.1.a), where "MODE" stands for any
    terminal production of the metanotion 'MODE'.}.
@@ -751,9 +755,9 @@ PP.4. References
    elaboration as a called-real-cohesion (8.2.0.1.e).}
 
    g) If something is left undefined or is said to be undefined, then this
-   means that it is not [change:defined->determined] by this Report alone, and
-   that, for its [change:definition->determination], information from outside
-   this Report alone, and that, for its [change:definition->determination],
+   means that it is not determined by this Report alone, and
+   that, for its determination, information from outside
+   this Report alone, and that, for its determination,
    information from outside this Report has to be taken into account.
 
 1.1.7. The extended language
@@ -771,7 +775,7 @@ PP.4. References
    a) The representation language represents the extended language; i.e. a
    program in the extended language, in which all symbols are replaced certain
    typographical marks by virtue of "representations", given in Section
-   [xref:3.1.1], and in which all commas {commas, not comma-symbols} are
+   «xref:3.1.1», and in which all commas {commas, not comma-symbols} are
    deleted, is a program in the representation language and has the same
    meaning.
 
@@ -784,7 +788,7 @@ PP.4. References
    {i.e. a version of the language suited to the supposed preference of the
    human or mechanical interpreter of the language}.
 
-   {e.g., [underlined:begin], [bold:begin] and 'BEGIN' are all
+   {e.g., «underlined:begin», «bold:begin» and 'BEGIN' are all
    representations of the begin-symbol in the representation language.}
 
 1.2. The metaproduction rules
@@ -957,10 +961,10 @@ PP.4. References
 
    h) SELERATOR : selection ; selector ; declarator.
 
-   {Rule f implies that all notions ([xref:1.1.2.a]) are productions
-   ([xref:1.1.3.d]) of the metanotion ([xref:1.1.3.a]) 'NOTION'; for the use
-   of this metanotion, see [xref: 3.0.1.b, c, d, e, f]. Rule d yields an
-   infinite sequence; for the use of this metanotion, see [xref:5.5.1.6.a].}
+   {Rule f implies that all notions («xref:1.1.2.a») are productions
+   («xref:1.1.3.d») of the metanotion («xref:1.1.3.a») 'NOTION'; for the use
+   of this metanotion, see «xref: 3.0.1.b, c, d, e, f». Rule d yields an
+   infinite sequence; for the use of this metanotion, see «xref:5.5.1.6.a».}
 
        {"Wll 'slithy' means 'lithe' and 'slimy'. ...
         You see it's like a portmanteau -- there are
@@ -984,8 +988,8 @@ PP.4. References
    defining occurrences. Unless otherwise specified, these context from their
    defining occurrences. Unless otherwise specified, these occurrences
    identify those in the identity-declarations of the standard-declarations
-   in Chapter [xref:10] (e.g. random from [xref:10.3.k] or pi from
-   [xref:10.3.a])
+   in Chapter «ref:10» (e.g. random from «ref:10.3.k» or pi from
+   «ref:10.3.a»)
    or those in:
        int i, j, k, m, n ; real a, b, x, y ; bool p, q, overflow ; char c;
        format f ; bits t ; string s ; compl w, z ;
