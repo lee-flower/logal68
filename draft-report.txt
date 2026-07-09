@@ -229,12 +229,12 @@ PP.1. History of the Draft Report
    a) Working Group 2.1 on ALGOL of the International Federation for Information
    Processing has discussed the development of "ALGOL X", a successor to ALGOL 60
    [3] since 1963. At its meeting in Princeton in May 1965, WG 2.1 invited written
-   descriptions of the language based on the previous discussions. At the 
+   descriptions of the language based on the previous discussions. At the
    meeting near Grenoble in October 1965, three reports describing more or
    less complete languages were amongst the contributions, by Niklaus Wirth
    [5], by Gerhard Seegmüller [4] and by Aad van Wijngaarden [6]. In [4] and
    [5], the descriptional technique of [3] was used, whereas [6] featured a
-   new technique for language design and defintion. Another significant
+   new technique for language design and definition. Another significant
    contribution was a paper by Tony Hoare [2].
 
    b) At meetings in Kootwijk in April 1966, Warsaw in October 1966 and Zandvoort
@@ -622,63 +622,72 @@ PP.4. References
 1.1.4. The production rules of the metalanguage
 
     The production rules of the metalanguage are the rules obtained from the rules
-    in Section 1.2 in the following steps:
+    in Section «ref:1.2» in the following steps:
 
     Step 1: If some rule contains one or more "semicolons" (";"), then it is
       replaced by two new rules, the first of which consists of the part of that
       rule up to and including the first semicolons with that semicolon replaced
-      by a point, and the second of which consists of the part of that rule up to
-      and including the first semicolon with that semicolon replaced by a point,
-      and the second of which consists of a copy of that part of the rule up to
-      and including the colon, followed by the part of the original rule following
-      its first semicolon, whereupon, Step 1 is taken again;
+      by a point, and the second of which consists of a copy of that part of
+      the rule up to and including the colon, followed by the part
+      of the original rule following its first semicolon, whereupon,
+      Step 1 is taken again;
 
-    Step 2: A number of production rules for the metanotion 'ALPHA' {1.2.1.n} each
-      of whose direct productions is another small letter, may be added.
+    Step 2: A number of production rules for the metanotion '«tt:ALPHA»'
+      {«ref:1.2.1.n»} each of whose direct productions is another small 
+      letter, may be added.
 
-    {For instance, the rule 'TAG : LETTER ; TAG LETTER ; TAG DIGIT.', from
-    1.2.1.1 is replaced by the rules 'TAG : LETTER.' AND 'TAG : TAG LETTER ; TAG
-    DIGIT.', and the second of these is replaced by the rules 'TAG : LETTER.' and
-    'TAG : TAG LETTER ; TAG DIGIT.', and teh second of these is replaced by
-    'TAG : TAG LETTTER.' and 'TAG : TAG DIGIT.' thus resulting in three rules from
+    {For instance, the rule '«tt:TAG : LETTER ; TAG LETTER ; TAG DIGIT.»', from
+    «ref:1.2.1.1» is replaced by the rules
+    '«tt:TAG : LETTER.»' and '«tt:TAG : TAG  LETTER ; TAG DIGIT.»',
+    and the second of these is replaced by
+    '«tt:TAG : TAG LETTER ; TAG DIGIT.»', thus resulting in three rules from
     the original one. The reader may find it helpful to read ":" as "may be a",
     "," as "followed by a" and ";" as "or a".}
 
 1.1.5. The production rules of the strict language
 
    The production rules of the strict language are the rules obtained in the following steps from the
-   rules given in Chapters 2 up to 8 inclusive under Syntax:
+   rules given in Chapters «ref:2» up to «ref:8» inclusive under Syntax:
 
-   Setp 1: Identical with Step 1 of 1.1.4;
+   Step 1: Identical with Step 1 of 1.1.4;
 
-   Step 2: If a given rule now contains one or more sequence of capital letters, the this (these)
-     sequence(s) is (are) interpreted as (a) sequence(s) of the metanotions of Section 1.2 {The
-     metanotion of 1.2 have been chosen such that this interpretation is unique.}, and then for each
-     terminal production of such a metanotion, a new rule is obtained by replacing that metanotion,
-     throughout a copy of the given rule, by that terminal production, whereupon the given rule is
-     discarded and Step 2 is taken; otherwise, the given rule is a production rule of the strict
+   Step 2: If a given rule now contains one or more sequences of capital
+     letters, the this (these) sequence(s) is (are) interpreted as (a)
+     sequence(s) of the metanotions of Section «tt:1.2» {The metanotion of 1.2
+     have been chosen such that this interpretation is unique.}, and then for
+     each terminal production of such a metanotion, a new rule is obtained by
+     replacing that metanotion, throughout a copy of the given rule, by that
+     terminal production, whereupon the given rule is discarded and Step 2 is
+     taken; otherwise, the given rule is a production rule of the strict
      language.
 
    Step 3: A number of production rules for the notions 'other mode indication'
-     and other operators indice {4.2.1.b, e, f} each of whose direct production is a
-     basic token {3.0.1.a} from any other symbol may be added.
+     and other operators indices {«ref:4.2.1.b», «ref:4.2.1.e», «ref:4.2.1.f»}
+     each of whose direct production is a basic token {«ref:3.0.1.a»}
+     different from any other symbol may be added.
 
-   Step 4: A number of production rules may be added for the notions 'other string item'
-     {5.3.1.b} each of whose direct productions is a symbol different from any character-token with
-     the restrictions that no other-comment-item is the comment-symbol and no other-string-item is
-     the quote-symbol.
+   Step 4: A number of production rules may be added for the notions 'other
+     comment item' {«ref:3.0.9.c» 'other string item' {«ref:5.3.1.b»} each of
+     whose direct productions is a symbol different from any character-token
+     with the restrictions that no other-comment-item is the comment-symbol
+     and no other-string-item is the quote-symbol.
 
-   {The rule 'actual LOWEPER bound : strict LOWPER bound.' derived from 7.1.1.r by Step 1 is used in
-   Step 2 to provide two production rules of the strict language, viz. 'actual lower bound : strict
-   lower bound.' and 'actual uppwer bound : strict uppwer bound.'. Note that 'actual lower bound :
-   strict uppwer bound.' is not a production rule of the strict language, since the replacement of
-   the metanotion 'LOWPER' by one of its productions must be consistent throughout. Since some
-   mentanotions have an infinite number of terminal productions, the number of notions of the strict
-   language is infinite and the number of production rules for a given notion may be infinite;
+   {The rule '«tt:actual LOWEPER bound : strict LOWPER bound.»' derived from
+   «ref:7.1.1.r» by Step 1 is used in Step 2 to provide two production rules
+   of the strict language, viz.
+   '«tt:actual lower bound : strict lower bound.»' and
+   '«tt:actual upper bound : strict upper bound.»'.
+   Note that '«tt:actual lower bound : strict uppwer bound.»' is not a
+   production rule of the strict language, since the replacement of
+   the metanotion '«tt:LOWPER»' by one of its productions must be consistent
+   throughout. Since some mentanotions have an infinite number of terminal 
+   productions, the number of notions of the strict language is infinite and
+   the number of production rules for a given notion may be infinite;
    moreover, since some metanotions have terminal productions of infinite length, some notions are
-   infinitely long. For examples see 4.1.1. Some production rules obtained from a rule containing a
-   metanotion may be blind alleys in the sense that no production rule is given for some notion to
-   the right of the colon even though it is not a symbol.}
+   infinitely long. For examples see «ref:4.1.1». Some production rules
+   obtained from a rule containing a metanotion may be blind alleys in the
+   sense that no production rule is given for some notion to the right of the
+   colon even though it is not a symbol.}
 
 
 1.1.6. The semantics of the strict language
@@ -998,6 +1007,6 @@ PP.4. References
        proc x or y = ref real expr(random < .5 | x | y) ;
        proc ncos = (int i) real : cos(2 × pi × i/n) ;
        proc nsin = (int i) real : sin(2 × pi × i/n) ;
-       proc g = (real u) real : (arctan(u) - a + u - 1) ;
+       proc g = (real u) real : (arctan(u) - a u - 1) ;
        proc stop = expr(l:l) ;
        exit: princeton: grenoble: kootwijk: warsaw: zandvoort: amsterdam : x :=}
