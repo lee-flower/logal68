@@ -1,0 +1,120 @@
+<<chapter|pp:PP. Provisional Prologue>>
+
+<<section-1|pp-1:PP.1. History of the Draft Report>>
+
+   Habent sua fata libelli.
+   De litteris, Terentianus Maurus.
+
+a) Working Group 2.1 on ALGOL of the International Federation for
+Information Processing has discussed the development of "ALGOL X", a
+successor to ALGOL 60 <<see|ext-3:[3]>> since 1963. At its meeting in Princeton in
+May 1965, WG 2.1 invited written descriptions of the language based on
+the previous discussions. At the meeting near Grenoble in October 1965,
+three reports describing more or less complete languages were amongst
+the contributions, by Niklaus Wirth <<see|ext-5:[5]>>, by Gerhard Seegmüller <<see|ext-4:[4]>> and
+by Aad van Wijngaarden <<see|ext-6:[6]>>. In <<see|ext-4:[4]>> and <<see|ext-5:[5]>>, the descriptional technique
+of <<see|ext-3:[3]>> was used, whereas <<see|ext-6:[6]>> featured a new technique for language design
+and definition. Another significant contribution was a paper by Tony
+Hoare <<see|ext-2:[2]>>.
+
+b) At meetings in Kootwijk in April 1966, Warsaw in October 1966 and
+Zandvoort near Amsterdam in May 1967, a number of successive approximations
+to a final report were submitted by a team working in Amsterdam.
+consisting first of A. van Wijngaarden and Barry Mailloux <<see|ext-7:[7]>>, later
+reinforced by John Peck <<see|ext-8:[8]>>, and finally by Kees Koster. A rather complete
+version <<see|ext-9:[9]>> was used during a course on ALGOL 68 held in Amsterdam in
+the end of 1967. This course served as a test case and the present Draft
+Report was made on the basis of it using the experience of explaining
+the language to a skilled audience.
+
+c) The authors acknowledge with pleasure and thanks the whole-hearted
+cooperation, support, interest, criticism and violent objections from
+members of WG 2.1 and many other people interested in ALGOL {Rev. 3.15, 16}.
+Deserving special mention are Jan Garwick, Jack Merner,
+Peter Ingerman and Manfred Paul for <<see|ext-1:[1]>> and above all Miss Hetty
+Schuuring for still smiling after several years of most demanding
+typing of a continuously varying manuscript. An occasional choice of
+a, not inherently meaningful, identifier in the sequel may compensate
+for not mentioning more names in this section.
+
+d) The dogmatic, perhaps pedantic, approach of the authors, and the many
+errors they made, caused this Draft Report to appear late; they are
+convinced, however, that their approach is the right one.
+
+<<section-1|pp-2:PP.2. Membership of the Working Group>>
+
+   Verum homines notos sumere odiosum est.
+   Pro Roscio Amerino,        M.T. Cicero.
+
+At this moment, the members of WG 2.1 are:
+
+   F.L. Bauer, H. Bekić, L. Bolliet, E.W. Dijkstra, F.G. Duncan, A.P. Ershov,
+   J.V. Garwick, A. Grau, C.A.R. Hoare, P.Z. Ingerman, E.T. Irons, C. Katz,
+   I.O. Kerner, P.J. Landin, S.S. Lavrov, H. Leroy, J. Loeckx, B.J. Mailloux,
+   A. Mazurkiewicz, J. McCarthy, J.N. Merner, S. Moriguti, P. Naur, M. Nivat,
+   M. Pacelli, M. Paul, J.E.L. Peck, W.L. van der Poel (Chairman), B. Randell,
+   D.T. Ross, K. Samelson, G. Seegmüller, W.M. Turski (Secretary),
+   A. van Wijngaarden, N. Wirth, M. Woodger and N. Yoneda.
+
+<<section-1|pp-3:PP.3. Distribution of the Draft Report>>
+
+   A perfect judge will read each work of wit
+   with the same spirit that its author writ.
+   An Essay on Criticism,            A. Pope.
+
+a) The Draft Report is, on request of WG 2.1, distributed as a supplement
+to ALGOL Bulletin 26 in order that all people interested in ALGOL have
+insight in the Draft Report and can send remarks to improve the final
+Report. These remarks should be sent to:
+
+   EDITOR ALGOL 68,
+   Mathematisch Centrum,
+   2e Boerhaavestraat 49,
+   AMSTERDAM-O, HOLLAND.
+
+b) All remarks will be considered, but not necessarily individually
+answered. If they are received in time and if they seem relevant, then
+they will be taken into account in drafting the final Report, which will
+be submitted for approval to WG 2.1, Technical Committee 2 on Programming
+Languages and the General Assembly of IFIP.
+
+c) It is pointed out that anyone, even an author, is invited to send
+remarks. In order to make it all at all possible to review all incoming
+remarks, one is, however, requested to use, as far as feasible, the
+method of indicating errata given in the Ephemeral Epilogue; this
+method will be clear after reading at least a part of the Draft Report.
+
+d) Before reading all of the Draft Report, one should first read
+Sections <<see/ee-2-5:EE 2.5>>, <<see/ee-6:6>>.
+
+<<section-1|pp-4:PP.4. References>>
+
+[1] <<label|ext-1>>J.V. Garwick, J.N. Merner, P.Z. Ingerman and M. Paul,
+Report of the ALGOL-X-I-O Subcommittee, WG 2.1 Working Paper,
+July 1966.
+
+[2] <<label|ext-2>>C.A.R. Hoare, Record Handling, WG 2.1 Working Paper, October 1965;
+also AB.21.3.6, November 1965.
+
+[3] <<label|ext-3>>P. Naur (Editor), Revised Report on the Algorithmic Language ALGOL 60,
+Regnecentralen, Copenhagen, 1962, and elsewhere.
+
+[4] <<label|ext-4>>G. SeegmGller, A Proposal for a Basis for a Report on a
+Successor to ALGOL 60, Bavarian Acad. Sci., Munich, October 1965.
+
+[5] <<label|ext-5>>N. Wirth, A Proposal for a Report on a Successor of ALGOL 60,
+Mathematisch Centrum, Amsterdam, MR 75, August 1965.
+
+[6] <<label|ext-6>>A. van Wijngaarden, Orthogonal Design and Description of a Formal
+Language, Mathematisch Centrum, Amsterdam, MR 76, October 1965.
+
+[7] <<label|ext-7>>A. van Wijngaarden and B.J. Mailloux, A Draft Proposal for the
+Algorithmic Language ALGOL X, WG 2.1 Working Paper, October 1966.
+
+[8] <<label|ext-8>>A. van Wijngaarden, B.J. Mailloux and J.E.L. Peck, A Draft Proposal
+for the Algorithmic Language ALGOL 67,
+Mathematisch Centrum, Amsterdam, MR 88, May 1967.
+
+[9] <<label|ext-9>>A. van Wijngaarden, B.J. Mailloux and J.E.L. Peck, A Draft Proposal
+for the Algorithmic Language ALGOL 68,
+Mathematisch Centrum, Amsterdam, MR 92, November 1967.

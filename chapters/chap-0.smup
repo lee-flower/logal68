@@ -1,0 +1,199 @@
+<<chapter|0:0. Introduction>>
+
+<<section-1|0-1:0.1. Aims and principles of design>>
+
+a) In defining the Algorithmic Language ALGOL 68, the members of
+Working Group 2.1 of the International Federation for Information
+Processing express their belief in the value of a common programming
+language serving many people in many countries.
+
+b) The language is designed to communicate algorithms, to execute them
+efficiently on a variety of different computers, and to aid in teaching
+them to students.
+
+c) The members of the Group, influenced by several years of experience
+with ALGOL 60 and other programming languages, hope that the following
+has been achieved:
+
+<<section-2|0-1-1:0.1.1. Completeness and clarity of description>>
+
+The Group wishes to contribute to the solution of the problems of
+describing a language clearly and completely. It is recognized, however,
+that the method adopted in this Report may be difficult for the
+uninitiated reader.
+
+<<section-2|0-1-2:0.1.2. Orthogonal design>>
+
+The number of independent primitive concepts was minimized in order that
+the language by easy to describe, to learn, and to implement. On the
+other hand, these concepts have been applied "orthogonally" in order to
+maximize the expressive power of the language, and yet without introducing
+deleterious superfluities.
+
+<<section-2|0-1-3:0.1.3. Security>>
+
+ALGOL 68 has been designed in such a way that nearly all syntactical and
+many other errors can be detected easily before they lead to calamitous
+results. Furthermore, the opportunities for making such errors are
+greatly restricted.
+
+<<section-3|0-1-4-1:0.1.4.1. Static mode checking>>
+
+The syntax of ALGOL 68 is such that no mode checking during run time
+is necessary except during the elaboration of conformity-relations {<<see/sect-8-9:8.9>>}
+the use of which is required only in those cases in which the programmer
+explicitly makes use of the flexibility offered by the united mode
+feature.
+
+<<section-3|0-1-4-2:0.1.4.2. Independent compilation>>
+
+ALGOL 68 has been designed such that the main line programs and procedures
+can be compiled independently of one another without loss of object
+program efficiency, provided that during each such independent compilation
+specification of the mode of all nonlocal quantities is provided; see
+the remarks after <<see|sect-2-3-c:2.3.c>>.
+
+<<section-3|0-1-4-3:0.1.4.3. Loop optimization>>
+
+Iterative processes are formulated in ALGOL 68 in such a way that
+straightforward application of well-known optimization techniques
+yields large gains during run time without excessive increase of
+compilation time.
+
+<<section-1|0-2:0.2. Comparison with ALGOL 60>>
+
+a) ALGOL 68 is a language of wider applicability and power than ALGOL 60.
+Although influenced by the lessons learned from ALGOL 60, ALGOL 68 has
+not been designed as an expansion of ALGOL 60 but rather as a completely
+new language based on new insights into the essential, fundamental
+concepts of computing and a new description technique.
+
+b) The result is that the successful features of ALGOL 60 reappear in
+ALGOL 68 but as special cases of more general constructions, along
+with completely new features. It is, therefore, difficult to isolate
+differences between the two languages; however, the following sections
+are intended to give insight into some of the more striking differences.
+
+<<section-2|0-2-1:0.2.1. Values in ALGOL 68>>
+
+a) Whereas ALGOL 60 has values of the types integer, real, boolean and
+string, ALGOL 68 features an infinity of "modes", i.e. generalizations
+of the concept type.
+
+b) Each plain value is either arithmetic, i.e. of integral or real mode
+and then it is of one of several lengths, or it is of boolean or
+character mode.
+
+c) <<label|ref-0-2-1-c>>In ALGOL 60, composition of values is possible into arrays, whereas
+in ALGOL 68, in addition to such "multiple" values, also "structured"
+values, composed of values of possibly different modes, are defined and
+manipulated. An example of a multiple value is a character array, which
+corresponds approximately to the ALGOL 60 string; examples of structured
+values are complex numbers and symbolic formulae.
+
+d) In ALGOL 68, the concept of a "name" is introduced, i.e. a value
+which is said to "refer to" another value; such a name-value pair
+corresponds to the ALGOL 60 variable. However, any name may take the
+value position in a name-value pair and thus chains of indirect addresses
+can be built up.
+
+e) The ALGOL 60 concept of a procedure body is generalized in ALGOL 68
+to the concept "routine", which also includes the formal parameters,
+and which is itself a value and therefore can be manipulated like any
+other value; the ALGOL 68 concept "format" has no ALGOL 60 counterpart.
+
+f) In contrast with plain values and multiple and structured values
+composed of plain values only, the significance of a name, routine or
+format or of a multiple or structured value composed of names, routines
+or formats, possibly amongst other values, is, in general, dependent on
+the context in which it appears. Therefore, the use of names, routines
+and formats is subject to some natural restrictions related to their
+"scope".
+
+<<section-2|0-2-2:0.2.2. Declarations in ALGOL 68>>
+
+a) Whereas ALGOL 60 has type declarations, array declarations, switch
+declarations and procedure declarations, ALGOL 68 features the "identity-
+declaration" whose expressive power includes all of these, and more. In
+fact, the identity-declaration declares not only variables, but also
+constants, of any mode and, moreover, forms the basis of a highly efficiency
+and powerful parameter mechanism.
+
+b) Moreover, in ALGOL 68, a "mode-declaration" permits the construction
+of new modes from already existing ones. In particular, the modes of
+multiple values and structured values may be defined this way; in addition,
+union of modes may be defined for use e.g. in an identity-declaration
+allowing each value referred to by a given name to be of one of the
+member modes.
+
+c) Finally, in ALGOL 68, a "priority-declaratlon" and an "operation-
+declaratlon" permit the introduction of new operators, the definition
+of their operation and the extension or revision of the class of
+operands applicable to already established operators.
+
+<<section-2|0-2-3:0.2.3. Dynamic storage allocation in ALGOL 68>>
+
+Whereas ALGOL 60 (apart from the so-called "own dynamic arrays") implies
+"stack"-oriented storage-allocation regime, sufficient to cope with a
+statically (i.e. at compile time) determined number of values, ALGOL 68
+provides, in addition, the ability to generate a dynamically (i.e. at run
+time) determined number of values, which ability implies the use of
+additional, well established, storage-allocation techniques.
+
+<<section-2|0-2-4:0.2.4. Collateral elaboration in ALGOL 68>>
+
+Whereas, in ALGOL 60, statements are "executed consecutively", in
+ALGOL 68 "phrases" are "elaborated serially" or "collaterally". This last
+facility is conducive to more efficient object programs under many
+circumstances, and increases the expressive power of the language.
+facilities for parallel programming, though restricted to the essentials
+in view of the none-too-advanced state of the art, have been introduced.
+
+<<section-2|0-2-5:0.2.5. Standard declarations in ALGOL 68>>
+
+The ALGOL 60 standard functions are all included in ALGOL 68 along
+with many other standard declarations. Amongst these are "environment
+inquiries", which make it possible to determine certain properties of
+implementation, and "transput" declarations, which make it
+possible, at run time, to obtain data from and to deliver results to
+external media.
+
+<<section-2|0-2-6:0.2.6. Some particular constructions in ALGOL 68>>
+
+a) The ALGOL 60 concepts of block, compound statement and parenthesized
+expression are unified in ALGOL 68 into "closed-clause". A closed-clause
+may be an expression and possess a value. Similarly, the ALGOL 68
+"assignation" , which is a generalization of the ALGOL 60 assignment
+statement, may be an expression and, as such, also possesses a value.
+
+b) The ALGOL 60 concept of subscription is generalized to the ALGOL 68
+concept of "indexing", which allows the selection not only of a single
+element of an array but also subarrays with the same or any smaller
+dimensionality and with possibly altered bounds.
+
+c) ALGOL 68 provides not only the multiple values mentioned in <<see|ref-0-2-1-c:0.2.1.c>>,
+but also "collateral-expressions" which serve to compose these values
+from other, simpler values.
+
+d) The ALGOL 60 for statement is modified into a more concise and
+efficient "repetitive statement".
+
+e) The ALGOL 60 conditional expression and conditional statement, unified
+into a "conditional-clause", are improved by requiring them to end with
+a closing symbol whereby the two alternative clauses admit the same
+syntactic possibilities. Moreover, the conditional-clause is generalized
+into a "case" clause which allows the efficient excerption from an arbitrary
+number of clauses depending on the value of an integral expression.
+
+f) Some less successful ALGOL 60 concepts, such as own quantities and
+integer labels have not been included in ALGOL 68, and some concepts like
+designational expressions and switches do not appear as such in ALGOL 68,
+but their expressive power is included in other, more general, constructions.
+
+   True wisdom knows
+   it must comprise
+   some nonsense
+   as a compromise,
+   lest fools should fail
+   to find it wise.
+   Grooks,     Piet Hein
