@@ -1,0 +1,108 @@
+<<chapter|12:12. Glossary>>
+
+Given below are the locations of the first, and sometimes other,
+instructive appearances of a number of words which, in Chapter 1 up to
+10 of this Report, have a specific technical meaning. A word appearing
+in different grammatical forms (e.g. "conversion", "convert", "converted",
+"converting") is given once, usually as infinitive (e.g. "convert").
+
+- action <<see|sect-2-2:2.2>>; <<see|sect-2-2-5:2.2.5>>
+- adjusted from <<see|ref-2-2-4-1-h:2.2.4.1.h>>
+- agree <<see|sect-5-5-1:5.5.1>>
+- ALGOL-68 <<see|sect-4-4:4.4>>
+- alternate <<see|sect-10-5-1:10.5.1>>
+- applied <<see|ref-4-1-2-a:4.1.2.a>>
+- appoint <<see|ref-6-0-2-a:6.0.2.a>>
+- arithmetic <<see|ref-2-2-3-1-a:2.2.3.1.a>>
+- assign <<see|sect-2-2-2-1:2.2.2.1>>; <<see|ref-8-8-2-c:8.8.2.c>>
+- asterisk <<see|ref-1-1-2-c:1.1.2.c>>
+- automaton <<see|ref-1-1-1-a:1.1.1.a>>
+- backfile <<see|sect-10-5-1:10.5.1>>
+- capital letter <<see|ref-1-1-3-a:1.1.3.a>>
+- case <<see|ref-9-4-c:9.4.c>>
+- channel <<see|sect-10-5-1:10.5.1>>
+- closed <<see|sect-10-5-1:10.5.1>>
+- collateral action <<see|sect-2-2-5:2.2.5>>
+- colon <<see:ref-1-1-2-c:1.1.2.c>>
+- comma <<see:ref-1-1-2-b:1.1.2.b>>
+- compile <<see:ref-2-3-c:2.3.c>>
+- completed <<see:ref-6-0-2-a:6.O.2.a>>
+- component of <<see|ref-2-2-2-h:2.2.2.h>>, <<see|ref-2-2-2-k:k>>
+- composite <<see|ref-3-1-2-d:3.1.2.d>>
+- computer <<see|ref-1-1-1-a:1.1.1.a>>
+- connected to <<see|ref-4-4-3-b:4.4.3.b>>
+- constituent <<see|ref-1-1-6-d:1.1.6.d>>; <<see|ref-2-2-2-b:2.2.2.b>>
+- contain <<see|ref-1-1-6-b:1.1.6.b>>; <<see|ref-2-2-2-b:2.2.2.b>>
+- context conditions <<see|sect-4-4:4.4>>
+- conversion key <<see|sect-10-5-1:10.5.1>>
+- convert <<see|sect-5-5-1:5.5.1>>
+- define <<see|ref-2-2-2-c:2.2.2.c>>; <<see|ref-4-1-2-a:4.1.2.a>>, <<see|ref-4-1-2-b:b>>
+- describe <<see|ref-2-2-3-3-b:2.2.3.3.b>>
+- descriptor <<see|ref-2-2-3-3-a:2.2.3.3.a>>
+- developed <<see|ref-7-1-2-b:7.1.2.b>>
+- direct production <<see|ref-1-1-2-c:1.1.2.c>>
+- divided by <<see|ref-2-2-3-1-c:2.2.3.1.c>> ; <<see|ref-10-2-3-m:10.2.3.m>>
+- edit <<see|ref-5-5-1:5.5.1>>
+- elaborate <<see|ref-1-1-6-e:1.1.6.e>>
+- elaborate collaterally <<see|ref-6-3-2-a:6.3.2.a>>
+- element <<see|ref-2-2-2-k:2.2.2.k>> ; <<see|ref-2-2-3-3-a:2.2.3.3.a>>
+- elementary <<see|ref-2-2-5:2.2.5>> ; <<see|ref-6-4-2-c:6.4.2.c>>
+- end of file <<see|ref-10-5-1:10.5.1>>
+- English language <<see|ref-1-1-1-b:1.1.1.b>>
+- environment enquiry <<see|ref-10-a:10.a>>; <<see|ref-10-1:10.1>>
+- equivalent to <<see|ref-2-2-2-h:2.2.2.h>>, <<see|ref-2-2-2-j:2.2.2.j>>
+- extended language <<see|ref-1-1-1-a:1.1.1.a>>; <<see|sect-1-1-7:1.1.7>>
+- extension <<see|sect-1-1-7:1.1.7>>
+- external object <<see|sect-2-2-1:2.2.1>>
+- false <<see|ref-2-2-3-1-e:2.2.3.1.e>>
+- field <<see|ref-2-2-2-k:2.2.2.k>> ; <<see|sect-2-2-3-2:2.2.3.2>>
+- file <<see|sect-5-5-1:5.5.1>>; <<see|sect-10-5-1:10.5.1>>
+- follow <<see|ref-1-1-6-a>>
+- formal language <<see|ref-1-1-1-b:1.1.1.b>>
+- format <<see|sect-2-2-3:2.2.3>>; <<see|sect-2-2-3-4:2.2.3.4>>
+- halted <<see|ref-6-0-2-a:6.0.2.a>>; <<see|ref-10-4-a:10.4.a>>
+- hardware language <<see|ref-1-1-8-b:1.1.8.b>>
+- hold <<see|sect-2-2:2.2>>
+- home <<see|ref-4-1-2-b:4.1.2.b>>
+- human being <<see|ref-1-1-1-a:1.1.1.a>>
+- identification condition <<see|sect-4-4-1:4.4.1>>
+- identify <<see|ref-2-2-2-b:2.2.2.b>>
+- implementation <<see|ref-2-3-c:2.3.c>>
+- index <<see|ref-2-2-3-3-a:2.2.3.3.a>>
+- indication-applied <<see|ref-4-2-2-a:4.2.2,a>>
+- indication-define <<see|ref-2-2-2-c:2.2.2.c>> ; <<see|ref-4-2-2-a:4.2.2.a>>, <<see|ref-4-2-2-b:b>>
+- indit <<see|sect-5-5-1:5.5.1>>
+- initiate <<see|ref-2-2-2-g:2.2.2.g>>; <<see|ref-6-0-2:6.0.2.a>>
+- Inner scope <<see|ref-2-2-4-2-a:2.2.4.2.a>>, <<see|ref-2-2-4-2-c:c>>, <<see|ref-2-2-4-2-d:d>>
+- input <<see|sect-5-5-1:5.5.1>> ; 10.5.3, 5, 7
+- input-compatible 5.5. I
+- instance 2.2. I
+- internal object 2.2. I
+in the sense of numerical analysis
+2 . 2 . 3 . 1 . c
+integral equivalent 2.2.3.1.f
+interrupted 6.0.2.a, b
+length number 2.2.3.1.b
+list of metanotions I. 1.3.b
+list of notions I. 1.2.b
+lower bound 2.2.3.3. b
+lower state 2.2.3.3. b
+meaningful 4.4
+met alanguage 1.1.3.a
+metanotion 1. I.3. a
+minus 2.2.3.1.c; I0.2.2.g
+mode 1.1.6.c; 2.2.4.1
+mode conditions 4.4.2
+multiple value 2.2.3; 2.2.3.3
+name 2.2.2.1; 2.2.3; 2.2.3.5
+nil 2.2.2.1; 2.2.3.5.a
+notion 1.1.2.a
+object 2.2
+object program 2.3. c
+occurrence 2.2. I
+o~Tset 2.2.3.3.b
+operator-define 2.2.2.c; 4.3.2.a,b
+of the same mode as 2.2.2.h, i
+opened 10.5.1
+operator-applied 4.3.2.a
+outer scope 2.2.4.a, e, d

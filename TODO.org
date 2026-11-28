@@ -1,0 +1,47 @@
+#+TITLE: logal68 TODO list
+#+AUTHOR: lee-flower
+#+TODO: TODO(t) IN-PROGRESS(i) DONE(d) | WAITING(w) CANCELLED(c)
+
+* Finshed Chapters
+** DONE PP. Provisional Prologue
+** DONE 0. Introduction
+
+* Short chapters
+** IN-PROGRESS 12. Glossary
+** TODO 11. Examples
+   - [ ] 11.1. Complex square root
+   - [ ] 11.2. Innerproduct 1
+   - [ ] 11.3. Innerproduct 2
+   - [ ] 11.4. Innerproduct 3
+   - [ ] 11.5. Largest element
+   - [ ] 11.6. Euler summation
+   - [ ] 11.7. The norm of a vector
+   - [ ] 11.8. Determinant of a matrix
+   - [ ] 11.9. Greatest common divisor
+   - [ ] 11.10. Continued fraction
+   - [ ] 11.11. Formula manipulation
+   - [ ] 11.12. Informative retrieval
+** TODO 5. Denotations
+** TODO EE. Ephemeral Epilogue
+
+* Medium chapters
+** TODO 3. Basic tokens and general constructions
+** TODO 4. Identification and context conditions
+** TODO 6. Phrases
+** TODO 7. Unitary Declarations
+** TODO 8. Unitary expressions
+** TODO 9. Extensions
+
+* Long chapters
+** TODO 1. Language and metalanguage
+   - [ ] 1.1. The method of description
+   - [ ] 1.2. The metaproduction rules
+   - [ ] 1.3. Pragmatics
+** TODO 2. The computer and the program
+   - [ ] 2.1. Syntax
+   - [ ] 2.2. Terminology
+   - [ ] 2.3. Semantics
+** TODO 10. Standard declarations
+
+* References
+- [[https://algol68-lang.org/docs/algol68-draft-report.pdf][Scanned PDF]] from [[https://algol68-lang.org][Algol 68]].
